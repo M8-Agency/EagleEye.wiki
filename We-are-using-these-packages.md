@@ -2,11 +2,11 @@ Hello,
 
 These are the packages we are using in this project
 
-# Create-React-App
+### Create-React-App
 https://github.com/facebookincubator/create-react-app
 
-# Styled Components
+### Styled Components
 https://www.styled-components.com/docs/
 
-# React Dropzone
+### React Dropzone
 https://react-dropzone.js.org/
